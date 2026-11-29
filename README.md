@@ -14,4 +14,4 @@ Applications include any context in which importance or performance must be dete
 
 Refer to Chittaranjan Andrade's "Z Scores, Standard Scores, and Composite Test Scores Explained" for any further explanation on statistical technique.
 
-Andrade C. Z Scores, Standard Scores, and Composite Test Scores Explained. Indian J Psychol Med. 2021 Nov;43(6):555-557. doi: 10.1177/02537176211046525. Epub 2021 Oct 10. PMID: 35210687; PMCID: PMC8826187.
+Andrade C. Z Scores, Standard Scores, and Composite Test Scores Explained. Indian J Psychol Med. 2021 Nov;43(6):555-557. doi: 10.1177/02537176211046525. Epub 2021 Oct 10. PMID: 35210687; PMCID: PMC8826187. https://pmc.ncbi.nlm.nih.gov/articles/PMC8826187/
