@@ -13,6 +13,7 @@ Applications include any context in which importance or performance must be dete
 ---
 
 Excel Template: contains areas for multiple measurements 1-3 based on category 1-5, a binary section if category does not apply to every observation 1-80, a Composite Z-Score section to calculate individualized scores based on category 1-5, and Total Composite, which is a function of the composite Z-Score section. Note: current Total Composite Z-Scores are f(measure1,measure2,measure3) = measure 1 + measure 2 - measure 3. This was done due to the original context, which will not be disclosed. However, the adjusted function is dependent on context and the relationship between variables. 
+
 ---
 
 Refer to Chittaranjan Andrade's "Z Scores, Standard Scores, and Composite Test Scores Explained" for any further explanation on statistical technique.
